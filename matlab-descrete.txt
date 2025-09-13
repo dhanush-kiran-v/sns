@@ -1,0 +1,54 @@
+%Generation of UNIT impulse signal
+clc; close all; clear all;
+n=-2:1:2;
+y=[zeros(1,2),ones(1,1),zeros(1,2)];
+figure(1);
+plot(n,y);
+xlabel("Time ")
+ylabel("Amplitude")
+title('unit impulse');
+
+
+clc; close all; clear all;
+n=input('enter the n value');
+t=0:1:n-1;
+y=ones(1,n);
+figure(2)
+plot(t,y);
+title('unit step');
+xlabel("Time (sec)")
+ylabel("Amplitude")
+
+clc; close all; clear all;
+n=input('enter the n value');
+t=0:n;
+y=t;
+figure(3)
+stem(y,t);
+title('unit ramp');
+xlabel("Time (sec)")
+ylabel("Amplitude")
+
+t1 = linspace(-5,5);
+y1 = sinc(t1);
+plot(t1,y1)
+xlabel("Time (sec)")
+ylabel("Amplitude")
+title("Sinc Function")
+
+Fs = 60; % sampling freq
+t = -.5:1/Fs:.5;
+x = 1/(sqrt(2*pi*0.01))*(exp(-t.^2/(2*0.01)));
+figure(1);
+plot(t,x);
+title('Gaussian Pulse Signal');
+xlabel('Time (s)');
+ylabel('Amplitude');
+
+x = linspace(-2,2);
+ranges = abs((1.5).*x.^2 + 5);
+ranges(45:55) = 3.5;
+angles = linspace(-pi/2,pi/2,numel(ranges));
+scan = lidarScan(ranges,angles);
+plot(scan)
+

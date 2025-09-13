@@ -1,0 +1,45 @@
+(a) Sine wave
+Amplitude: 1 V
+Frequency: 4 Hz
+Phase offset: 0 radians
+Sample mode: Discrete
+Output complexity: Real
+Computation method: Trigonometric fcn
+Sample time: 1/500
+Samples per frame: 1
+
+(b) Constant
+Constant value: 1
+
+(c) Sine wave1
+Amplitude: 1 V
+Frequency: 50 Hz
+Phase offset: 0 radians
+Sample mode: Discrete
+Output complexity: Real
+Computation method: Trigonometric fcn
+Sample time: 1/5000
+Samples per frame: 1
+
+(d) Add
+List of signs: ++
+
+(e) Product and Product1
+Number of inputs: 2
+
+(f) Analog Filter Design
+Design method: Butterworth
+Filter type: Lowpass
+Filter order: 20
+Passband edge frequency (rad/s): 2*3.142*8
+
+(g) Analog Filter Design1
+Design method: Butterworth
+Filter type: Bandpass
+Filter order: 20
+Lower passband edge frequency (rad/s): 2*3.142*2
+Upper passband edge frequency (rad/s): 2*3.142*8
+
+(h) Scope
+Go to Settings, then click on History and Uncheck the limit data points to last
+Run time : 4sec
